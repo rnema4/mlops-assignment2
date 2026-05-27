@@ -156,7 +156,6 @@ The following practices were used to make the workflow reproducible:
 ## Submission Links
 
 | Resource           | Link                                                                                 
-| ------------------ | 
 | GitHub Repository  | https://github.com/rnema4/mlops-assignment2                                          |
 | Kaggle Notebook    | https://www.kaggle.com/code/ruchirnemag25ait2090/mlops-assignment2                   |
 | Hugging Face Model | https://huggingface.co/rnema4/distilbert-agnews-topics                               |
